@@ -1,0 +1,15 @@
+{
+  "name": "lights-of-qatar",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LIGHTS OF QATAR — Interactive 3D WebGL particle exploration of Qatar's architectural streetlight designs.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "verify": "node scripts/build.mjs",
+    "dev": "npx serve -s dist -l 3000"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
